@@ -1,6 +1,6 @@
 # VAANI 2.0
 
-## AI-Powered Parkinson's Vocal Biomarker Screening Platform
+## AI Powered Parkinson's Vocal Biomarker Screening Platform
 
 VAANI 2.0 is an AI-powered platform designed to identify early vocal biomarkers associated with Parkinson's Disease through voice analysis. By analyzing subtle changes in speech patterns, the system provides an accessible screening tool that can help identify potential warning signs before more severe symptoms develop.
 
